@@ -1,0 +1,20 @@
+{
+  "name": "pykwalify",
+  "package": "pykwalify",
+  "version": "1.0.0",
+  "title": "مكتبة pykwalify — مكتبة pykwalify للغة APL للغة APL",
+  "description": "مكتبة pykwalify للغة APL. كلمات عربية للغة APL تلف حزمة pykwalify.",
+  "entry": "pykwalify_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pykwalify"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pykwalify"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pykwalify"
+}
